@@ -8,7 +8,6 @@ import dao.EscolaDAO;
 import dto.AlunoDTO;
 import entity.Aluno;
 import entity.Curso;
-import entity.Data;
 import entity.EstadoCivil;
 import exception.DaoException;
 import exception.ServiceException;
@@ -33,7 +32,7 @@ public class AlunoService {
 			dataRetorno.setDia(dataConvertida.getDay());
 			return dataRetorno;
 		} catch (Exception e) {
-			System.out.println("Erro Conversão da data: " + e.getMessage());
+			System.out.println("Erro Conversï¿½o da data: " + e.getMessage());
 			return null;
 		}
 	}

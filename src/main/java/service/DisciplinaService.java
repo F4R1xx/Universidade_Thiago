@@ -3,8 +3,6 @@ package service;
 import java.util.Collection;
 
 import dao.EscolaDAO;
-import dto.DisciplinaDTO;
-import entity.Disciplina;
 import exception.DaoException;
 import exception.ServiceException;
 import exception.ServiceException.ServiceExceptionEnum;

@@ -17,11 +17,7 @@ import org.apache.commons.collections4.map.MultiKeyMap;
 
 import entity.Aluno;
 import entity.Curso;
-import entity.Data;
-import entity.Disciplina;
 import entity.EstadoCivil;
-import entity.Inscricao;
-import entity.Turma;
 import exception.DaoException;
 
 public class EscolaDAO {
